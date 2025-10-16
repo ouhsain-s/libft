@@ -6,9 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 11:43:47 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/15 17:04:57 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/16 12:22:13 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 void	*ft_memset(void *ptr, int value, size_t num)
 {

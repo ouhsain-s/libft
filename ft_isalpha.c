@@ -6,11 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 09:17:04 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/15 09:52:27 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/16 12:19:06 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-//#include <stdio.h>
+#include "libft.h"
 
 int	ft_isalpha(int c)
 {

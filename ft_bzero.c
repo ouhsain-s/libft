@@ -6,9 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 17:45:31 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/15 18:30:59 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/16 12:17:24 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {

@@ -6,9 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 10:40:55 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/15 10:45:48 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/16 12:22:33 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 size_t	ft_strlen(const char *s)
 {

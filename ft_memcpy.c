@@ -6,9 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 18:00:00 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/15 18:29:57 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/16 12:21:40 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 void	*memcpy(void *dest, const void *src, size_t n)
 {
