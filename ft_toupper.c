@@ -6,11 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 12:17:10 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/18 14:36:05 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/18 15:25:37 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ftlib.h"
+#include "libft.h"
 
 int	ft_toupper(int c)
 {

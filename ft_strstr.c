@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 14:14:48 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/18 14:27:31 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/18 15:23:01 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ char	*ft_strstr(const char *haystack, const char *needle)
 			c_needle++;
 		}
 		if (needle[c_needle] == '\0')
-			return (&haystack[c_haystack]);
+			return ((char *)(haystack + c_haystack));
 		c_haystack++;
 	}
 	return (NULL);
