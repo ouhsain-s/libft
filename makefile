@@ -6,7 +6,7 @@
 #    By: souhsain <marvin@42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/16 14:12:17 by souhsain          #+#    #+#              #
-#    Updated: 2025/10/16 20:59:55 by souhsain         ###   ########.fr        #
+#    Updated: 2025/10/17 20:42:16 by souhsain         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,7 +25,9 @@ $(NAME) : $(OBJS)
 	$(CC) $(CFLAGS) -c $< -o $@ 
 
 clean :
-	rm -f $(OBJS)
-fclean :
+	rm -f *.o
+fclean : clean
 	rm -f $(NAME)
 re : fclean all
+
+.PHONEY : clean all re fclean
