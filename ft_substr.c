@@ -6,13 +6,13 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 16:57:17 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/19 10:07:08 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/20 14:39:52 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char *ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char	*psub;
 	size_t	slen;
@@ -20,7 +20,7 @@ char *ft_substr(char const *s, unsigned int start, size_t len)
 	if (!s)
 		return (NULL);
 	slen = ft_strlen(s);
-	if (slen < start )
+	if (slen < start)
 		return (ft_strdup(""));
 	else if (start + len > slen)
 		len = slen - start;
@@ -29,4 +29,4 @@ char *ft_substr(char const *s, unsigned int start, size_t len)
 		return (NULL);
 	ft_strlcpy(psub, (s + start), len + 1);
 	return (psub);
-}	
+}

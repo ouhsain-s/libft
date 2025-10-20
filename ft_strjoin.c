@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 10:49:12 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/19 10:49:14 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/20 14:35:28 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,6 @@ char	*ft_strjoin(const char *s1, const char *s2)
 		return (NULL);
 	s1len = ft_strlen(s1);
 	s2len = ft_strlen(s2);
-	
 	pdest = malloc(s1len + s2len + 1);
 	if (!pdest)
 		return (NULL);

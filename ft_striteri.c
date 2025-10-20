@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 11:53:30 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/20 12:04:28 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/20 14:42:49 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
 	size_t	count;
-	
+
 	if (!s || !f)
 		return ;
 	count = 0;

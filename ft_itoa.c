@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 17:09:10 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/20 14:08:01 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/20 14:41:49 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,13 +32,13 @@ static	int	getlen_number(long int n)
 
 char	*ft_itoa(int n)
 {
-	int	numlen;
+	int		numlen;
 	char	*string_num;
 
 	if (n == 0)
-		return(ft_strdup("0"));
+		return (ft_strdup("0"));
 	if (n == -2147483648)
-		return(ft_strdup("-2147483648"));
+		return (ft_strdup("-2147483648"));
 	numlen = getlen_number(n);
 	string_num = malloc(numlen + 1);
 	if (!string_num)
@@ -53,7 +53,7 @@ char	*ft_itoa(int n)
 	{
 		string_num[numlen - 1] = (n % 10) + '0';
 		n /= 10;
-		numlen--; 
+		numlen--;
 	}
 	return (string_num);
 }
