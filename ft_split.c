@@ -6,13 +6,13 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 13:56:52 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/19 16:31:39 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/20 14:09:53 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	num_ofwords(char const *s,  char c)
+static	size_t	num_ofwords(char const *s,  char c)
 {
 	size_t	words;
 	size_t	len;
@@ -28,7 +28,7 @@ size_t	num_ofwords(char const *s,  char c)
 	return words;
 }
 
-size_t	getlen_word(const char *start, char sep)
+static	size_t	getlen_word(const char *start, char sep)
 {
 	size_t	len;
 
@@ -38,7 +38,7 @@ size_t	getlen_word(const char *start, char sep)
 	return (len);
 }
 
-void	free_all(char **arr, size_t i)
+static	void	free_all(char **arr, size_t i)
 {
 	while (i > 0)
 	{
@@ -48,7 +48,7 @@ void	free_all(char **arr, size_t i)
 	free(arr);
 }
 
-int	filling_arr(char const *s, char **arr, char c)
+static	int	filling_arr(char const *s, char **arr, char c)
 {
 	size_t	wordlen;
 	size_t	count;

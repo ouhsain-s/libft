@@ -6,13 +6,13 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 10:50:29 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/19 13:49:19 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/20 14:10:35 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	find_start_tostr(char const *s, char const *set)
+static	size_t	find_start_tostr(char const *s, char const *set)
 {
 	size_t	count_s;
 	size_t	count_set;
@@ -58,4 +58,5 @@ char	*ft_strtrim(char const *s1, char const *set)
 		len--;
 	}
 	return(ft_substr(s1, start, (len - start)));
+	
 }
