@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 10:50:29 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/20 14:38:03 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/21 11:04:13 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	size_t	start;
 	size_t	len;
 	size_t	count_set;
-
+	
 	if (!s1 || !set)
 		return (NULL);
 	start = find_start_tostr(s1, set);
@@ -57,5 +57,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 			break ;
 		len--;
 	}
+	if (len < start)
+		return (NULL);
 	return (ft_substr(s1, start, (len - start)));
 }

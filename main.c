@@ -1,10 +1,23 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/10/21 18:24:08 by souhsain          #+#    #+#             */
+/*   Updated: 2025/10/21 18:25:54 by souhsain         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
-#include <stdio.h>
-#include <string.h>
-#include <stdlib.h>
+#include <unistd.h>
 
 int main(void)
 {
-    arr[]
+	if (ft_isalpha(45))
+		write(1, "IS ALPHA", 8);
+	else
+		write(1, "IS NOT ALPHA", 12);
     return 0;
 }
