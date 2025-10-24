@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 18:24:08 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/22 13:51:54 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/23 22:47:24 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,11 +18,23 @@
 
 int main(void)
 {
-	int fd = open("filetst.txt", O_RDWR);
-	ft_putendl_fd("hi i'am", fd);
-	ft_putendl_fd("salah dine", fd);
-	ft_putnbr_fd(20, fd);
-	ft_putstr_fd("year's old", fd);
-	//printf("%s",cs);
+	int n = 88;
+	int b = 44;
+	t_list	*head;
+	t_list	node0;
+	t_list	node1;
+	t_list	node2;
+
+	head = &node0;
+	node0.content = &n;
+	
+	ft_lstadd_front(&head, &node1);
+	head->content = &n;
+	node2.content = &b;
+	ft_lstadd_back(&head, &node2);
+	int g = *(int *)head->content;
+	printf("%d\n", g);
+
+	
     return 0;
 }

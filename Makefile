@@ -6,7 +6,7 @@
 #    By: souhsain <marvin@42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/16 14:12:17 by souhsain          #+#    #+#              #
-#    Updated: 2025/10/23 12:37:33 by souhsain         ###   ########.fr        #
+#    Updated: 2025/10/24 11:50:22 by souhsain         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -30,7 +30,7 @@ $(NAME) : $(OBJS)
 %.o : %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
-BONUS_SRCS = file1.c
+BONUS_SRCS = ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c ft_lstadd_back.c ft_lstclear.c ft_lstdelone.c ft_lstiter.c ft_lstmap.c
 BONUS_OBJS = $(BONUS_SRCS:%.c=%.o)
 
 bonus : $(BONUS_OBJS)
