@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 10:50:29 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/25 11:47:06 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 15:34:55 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,6 +58,6 @@ char	*ft_strtrim(char const *s1, char const *set)
 		len--;
 	}
 	if (len < start)
-		return (NULL);
+		return (ft_strdup(""));
 	return (ft_substr(s1, start, (len - start)));
 }

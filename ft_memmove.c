@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 09:59:08 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/25 12:11:48 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 13:22:33 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	psrc = (unsigned char *)src;
 	pdest = (unsigned char *)dest;
 	if (pdest > psrc)
-		cpy_array_fromlast(psrc, pdest, n);
+		cpy_arr_fromlast(psrc, pdest, n);
 	else
 	{
 		while (count < n)
