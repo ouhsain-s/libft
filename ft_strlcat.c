@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 12:15:28 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/18 14:03:39 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/24 16:00:56 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,9 @@ size_t	ft_strlcat(char *dest, const char *src, size_t size)
 	size_t	destlen;
 	size_t	srclen;
 	size_t	count;
-
+	
+	if (!dest || !src)
+		return (0);
 	count = 0;
 	destlen = ft_strlen(dest);
 	srclen = ft_strlen(src);

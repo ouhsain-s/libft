@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 14:14:48 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/21 10:16:29 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/24 16:30:18 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 	size_t	c_haystack;
 	size_t	c_needle;
 
+	if (!haystack || !needle)
+		return (NULL);
 	if (*needle == '\0')
 		return ((char *)haystack);
 	c_haystack = 0;

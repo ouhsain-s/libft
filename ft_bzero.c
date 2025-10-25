@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 17:45:31 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/16 12:17:24 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/24 15:44:46 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ void	ft_bzero(void *s, size_t n)
 	size_t			count;
 	unsigned char	*pchar;
 
+	if (!s)
+		return ;
 	count = 0;
 	pchar = (unsigned char *)s;
 	while (count < n)

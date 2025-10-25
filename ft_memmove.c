@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 09:59:08 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/21 21:18:14 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/24 15:56:59 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	unsigned char	*psrc;
 	unsigned char	*pdest;
 
+	if (!dest || !src)
+		return (NULL);
 	count = 0;
 	psrc = (unsigned char *)src;
 	pdest = (unsigned char *)dest;
