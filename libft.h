@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 11:53:19 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/25 12:22:11 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 15:45:22 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@
 # include <stddef.h>
 # include <stdlib.h>
 # include <unistd.h>
-# include <stdint.h>
 
 int		ft_isalpha(int c);
 int		ft_isdigit(int d);
