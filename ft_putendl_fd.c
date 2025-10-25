@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 12:21:29 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/20 14:43:16 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 10:02:16 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 
 void	ft_putendl_fd(char *s, int fd)
 {
+	if (!s)
+		return ;
 	while (*s)
 	{
 		write(fd, s, 1);

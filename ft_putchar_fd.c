@@ -6,12 +6,11 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 12:06:38 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 09:38:58 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 09:57:31 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include "fcntl.h"
 
 void	ft_putchar_fd(char c, int fd)
 {

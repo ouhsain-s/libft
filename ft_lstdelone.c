@@ -6,13 +6,13 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 22:54:05 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/23 23:02:06 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:43:24 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void ft_lstdelone(t_list *lst, void (*del)(void*))
+void	ft_lstdelone(t_list *lst, void (*del)(void*))
 {	
 	if (!lst || !del)
 		return ;

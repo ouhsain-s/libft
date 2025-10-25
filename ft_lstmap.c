@@ -6,24 +6,24 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/24 10:24:51 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 11:51:49 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:52:11 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list *ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*new_head;
 	t_list	*new_node;
-	if (!lst || !f || !del)
+
+	if (!lst || !f)
 		return (NULL);
-	
 	new_head = NULL;
-	while(lst)
+	while (lst)
 	{
 		new_node = ft_lstnew(f(lst->content));
-		if(!new_node)
+		if (!new_node)
 		{
 			ft_lstclear(&new_head, del);
 			return (NULL);

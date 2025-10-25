@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 14:13:41 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 16:49:22 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:39:31 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 void	*ft_calloc(size_t num, size_t size)
 {
 	void	*arr;
-	
+
 	if (size > 0 && num > (SIZE_MAX / size))
 		return (NULL);
 	arr = malloc(num * size);

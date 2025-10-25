@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 17:09:10 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/22 11:24:16 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:40:08 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ static	int	getlen_number(long int n)
 	{
 		n /= 10;
 		count++;
-	} 
+	}
 	return (count);
 }
 

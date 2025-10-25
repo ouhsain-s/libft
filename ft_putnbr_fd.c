@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/20 12:27:14 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/20 14:25:58 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 10:08:03 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,7 @@ static	void	putnbr_fd(int n, int fd)
 	char	c;
 
 	if (n > 9)
-	{
 		putnbr_fd((n / 10), fd);
-	}
 	c = (n % 10) + '0';
 	write(fd, &c, 1);
 }

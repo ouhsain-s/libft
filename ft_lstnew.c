@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 15:52:56 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/23 18:00:25 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:53:55 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,9 @@
 t_list	*ft_lstnew(void *content)
 {
 	t_list	*node;
+
 	node = malloc(sizeof(t_list));
-	if(!node)
+	if (!node)
 		return (NULL);
 	node->content = content;
 	node->next = NULL;

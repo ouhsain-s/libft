@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/17 12:16:52 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 16:10:20 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:48:06 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 char	*ft_strrchr(const char *s, int c)
 {
 	int	slen;
-	
+
 	slen = ft_strlen(s);
 	if (slen == 0)
 		return (NULL);

@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/23 21:58:48 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/23 22:04:30 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:51:08 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,10 @@
 
 t_list	*ft_lstlast(t_list *lst)
 {
-	while(lst)
+	while (lst)
 	{
-		if(!(lst->next))
-			return lst;
+		if (!(lst->next))
+			return (lst);
 		lst = lst->next;
 	}
 	return (NULL);

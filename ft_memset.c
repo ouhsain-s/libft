@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 11:43:47 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 15:31:00 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 11:48:57 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	*ft_memset(void *ptr, int value, size_t num)
 {
 	size_t			count;
 	unsigned char	*pchar;
-	
+
 	if (!ptr)
 		return (NULL);
 	pchar = (unsigned char *)ptr;

@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 11:53:19 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 11:51:29 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/25 12:22:11 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,10 +53,10 @@ char	**ft_split(char const *s, char c);
 char	*ft_itoa(int n);
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 
-typedef struct 		s_list
+typedef struct s_list
 {
 	void			*content;
-	struct  s_list	*next;
+	struct s_list	*next;
 }					t_list;
 t_list	*ft_lstnew(void *content);
 t_list	*ft_lstlast(t_list *lst);
