@@ -6,7 +6,7 @@
 #    By: souhsain <marvin@42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/16 14:12:17 by souhsain          #+#    #+#              #
-#    Updated: 2025/10/27 11:40:31 by souhsain         ###   ########.fr        #
+#    Updated: 2025/10/27 11:59:33 by souhsain         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -33,9 +33,8 @@ $(NAME) : $(OBJS)
 BONUS_SRCS = ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstsize_bonus.c ft_lstlast_bonus.c ft_lstadd_back_bonus.c ft_lstdelone_bonus.c ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c
 BONUS_OBJS = $(BONUS_SRCS:%.c=%.o)
 
-bonus : $(BONUS_OBJS)
-	ar -r $(NAME) $(BONUS_OBJS)
-	ar -s $(NAME)
+bonus : $(OBJS) $(BONUS_OBJS)
+	ar -rcs $(NAME) $^
 
 clean :
 	rm -f $(OBJS) $(BONUS_OBJS)
