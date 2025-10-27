@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 14:13:24 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 16:48:38 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/27 10:39:22 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,18 @@ static	int	ft_isspace(char c)
 	return (0);
 }
 
+int	chick_overflow(int *num , int sign)
+{
+	if (*num < 0)
+	{
+		if (sign == -1)
+			*num = 0;
+		else
+			*num = -1;
+		return (1);
+	}
+	return (0);
+}
 int	ft_atoi(const char *str)
 {
 	int	count;
@@ -37,6 +49,8 @@ int	ft_atoi(const char *str)
 	while (str[count] != '\0' && ft_isdigit(str[count]))
 	{
 		num = (num * 10) + (str[count] - '0');
+		if (chick_overflow(&num, sign))
+			return (num);
 		count++;
 	}
 	return (num * sign);
