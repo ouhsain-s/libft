@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 14:13:24 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/28 10:25:11 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/28 12:35:51 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,8 +34,8 @@ static	int	check_overflow(long *num, long tmp, int sign)
 
 int	ft_atoi(const char *str)
 {
-	int	count;
-	int	sign;
+	int		count;
+	int		sign;
 	long	num;
 	long	tmp;
 
