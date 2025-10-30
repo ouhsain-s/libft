@@ -6,7 +6,7 @@
 /*   By: souhsain <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 10:01:17 by souhsain          #+#    #+#             */
-/*   Updated: 2025/10/24 17:05:54 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/10/28 19:32:12 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,8 @@ char	*ft_strdup(const char *str)
 
 	count = 0;
 	slen = ft_strlen(str);
+	if (slen == 0)
+		return (NULL);
 	ps = (char *)malloc(slen + 1);
 	if (!ps)
 		return (NULL);
