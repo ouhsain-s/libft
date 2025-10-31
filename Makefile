@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: souhsain <marvin@42.fr>                    +#+  +:+       +#+         #
+#    By: souhsain <souhsain@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/10/16 14:12:17 by souhsain          #+#    #+#              #
-#    Updated: 2025/10/27 11:59:33 by souhsain         ###   ########.fr        #
+#    Updated: 2025/10/31 10:41:15 by souhsain         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,7 +25,7 @@ OBJS = $(SRCS:%.c=%.o)
 all :	$(NAME)
 
 $(NAME) : $(OBJS)
-	ar rcs $(NAME) $(OBJS)
+	ar -rcs $(NAME) $(OBJS)
 
 %.o : %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
