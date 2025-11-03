@@ -6,7 +6,7 @@
 /*   By: souhsain <souhsain@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 18:00:00 by souhsain          #+#    #+#             */
-/*   Updated: 2025/11/03 10:15:17 by souhsain         ###   ########.fr       */
+/*   Updated: 2025/11/03 12:06:40 by souhsain         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	unsigned char	*pdest;
 	unsigned char	*psrc;
 
-	if (!dest || !src)
+	if (!dest && !src)
 		return (NULL);
 	count = 0;
 	pdest = (unsigned char *)dest;
